@@ -434,10 +434,9 @@
   // 화면의 "선택 기간 합계"는 일별 값을 그대로 더한 단순 합산이다(activeUsers는 비집계
   // 지표라 동일 사용자가 여러 날 중복 집계될 수 있어 실제 순사용자 수보다 클 수 있음 — 사용자
   // 요청으로 별도 비집계 합계 조회는 넣지 않기로 함, 2026-10-14).
-  const GA4_GENERATED_AT = '2026-12-23 04:10 UTC (Supermetrics GA4/GAWA 조회, 정적 스냅샷)';
-  const GA4_RANGE = { from: '2026-12-02', to: '2026-12-22' };
+  const GA4_GENERATED_AT = '2026-12-24 04:10 UTC (Supermetrics GA4/GAWA 조회, 정적 스냅샷)';
+  const GA4_RANGE = { from: '2026-12-03', to: '2026-12-23' };
   const GA4_DAILY = [
-    { date: '2026-12-02', activeUsers: 4069, breathing: 1452, transcription: 337, careAudio: 22, mtmTextInput: 1 },
     { date: '2026-12-03', activeUsers: 5033, breathing: 1457, transcription: 335, careAudio: 14, mtmTextInput: 2 },
     { date: '2026-12-04', activeUsers: 5169, breathing: 1850, transcription: 375, careAudio: 20, mtmTextInput: 2 },
     { date: '2026-12-05', activeUsers: 2930, breathing: 791, transcription: 286, careAudio: 18, mtmTextInput: 0 },
@@ -457,7 +456,8 @@
     { date: '2026-12-19', activeUsers: 2635, breathing: 954, transcription: 327, careAudio: 12, mtmTextInput: 0 },
     { date: '2026-12-20', activeUsers: 2802, breathing: 1027, transcription: 304, careAudio: 14, mtmTextInput: 0 },
     { date: '2026-12-21', activeUsers: 2857, breathing: 974, transcription: 272, careAudio: 13, mtmTextInput: 0 },
-    { date: '2026-12-22', activeUsers: 4889, breathing: 1665, transcription: 300, careAudio: 10, mtmTextInput: 1 },
+    { date: '2026-12-22', activeUsers: 4862, breathing: 1665, transcription: 300, careAudio: 10, mtmTextInput: 1 },
+    { date: '2026-12-23', activeUsers: 3112, breathing: 837, transcription: 264, careAudio: 12, mtmTextInput: 1 },
   ];
 
   const numFmt = new Intl.NumberFormat('ko-KR');
